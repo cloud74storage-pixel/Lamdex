@@ -1,0 +1,6 @@
+{
+  "name": "Lamdex",
+  "description": "An elegant, secure browser with an ephemeral private session, advanced data-shredding capability, and a dark visual style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
